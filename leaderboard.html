@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Original+Surfer&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Leaderboard</title>
+    </head>
+
+    <body data-level="4">
+        <div id="wrapper">
+            <!-- <div class="bg-layer"></div> -->
+
+            <div class="leaderboard-overlay-nav">
+                <button class="back-btn" id="back-from-leaderboard">BACK</button>
+                <audio class="key-press" src="audio/key-press.mp3"></audio>
+                <div class="sound-controls">
+                    <audio class="bg-music" src="/audio/background-tune.mp3" loop></audio>
+                    <button class="music-switch-level">SWITCH MUSIC <br> <span>ON</span></button>
+                </div>
+            </div>
+            <h1>TOP 3 TIDY KIDS!</h1>
+            <audio class="key-press" src="audio/key-press.mp3"></audio>
+            <audio class="yey-fireworks" src="audio/yey-fireworks.mp3"
+                alt='sounds of fireworks and child crying out "YEY!"' preload="auto"></audio>
+            <img class="fireworks-animation" src="images/fireworks.svg" alt="fireworks animation">
+
+            <div class="leaderboard">
+
+                <div class="card">
+                    <p class="place">2nd</p>
+                    <div class="award">
+                        <img src="images/rosette-silver.png" class="silver-rosette" alt="silver rosette">
+                        <img src="images/avatar-placeholder-plain.png" class="second-place-img" alt="blond boy">
+                    </div>
+                    <p class="leader-name second-place-name">_ _ _ _</p>
+                    <p class="leader-score-second">_ _ _ _</p>
+                </div>
+
+                <div class="card first-place">
+                    <p class="place">1st</p>
+                    <div class="award">
+                        <img src="images/rosette-gold.png" class="gold-rosette" alt="gold rosette">
+                        <img src="images/avatar-placeholder-plain.png" class="first-place-img" alt="dark-haired boy">
+                    </div>
+                    <p class="leader-name first-place-name">_ _ _ _</p>
+                    <p class="leader-score-first">_ _ _ _</p>
+                </div>
+
+                <div class="card">
+                    <p class="place">3rd</p>
+                    <div class="award">
+                        <img src="images/rosette-bronze.png" class="bronze-rosette" alt="bronze rosette">
+                        <img src="images/avatar-placeholder-plain.png" class="third-place-img" alt="blond girl">
+                    </div>
+                    <p class="leader-name third-place-name">_ _ _ _</p>
+                    <p class="leader-score-third">_ _ _ _</p>
+                </div>
+
+            </div>
+
+
+            <p class="leaderboard-message speak"></p>
+
+            <button class="play-again-btn">PLAY AGAIN!</button>
+
+        </div>
+
+        <script src="jquery/jquery-3.2.1.js"></script>
+        <script src="jquery/jquery-ui.min.js"></script>
+        <script src="jquery/jquery.ui.touch-punch.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+
+</html>

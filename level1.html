@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Original+Surfer&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Tidy Up Your Bedroom! Level 1</title>
+    </head>
+
+    <body data-level="1" data-total="140">
+        <div id="wrapper">
+            <div class="bg-layer"></div>
+
+            <div id="intro">
+                <h1>TIDY UP YOUR BEDROOM!</h1>
+                <p>Choose your avatar</p>
+                <form id="player-form">
+                    <div class="avatar-grid">
+                        <audio class="avatar-select" src="audio/avatar-select.mp3"></audio>
+                        <img src="images/avatar1.png" class="avatar-option" alt="blond boy">
+                        <img src="images/avatar2.png" class="avatar-option" alt="dark-haired boy">
+                        <img src="images/avatar3.png" class="avatar-option" alt="blond girl">
+                        <img src="images/avatar4.png" class="avatar-option" alt="dark-haired girl">
+                    </div>
+
+                    <label for="name-input">Type your name:</label>
+                    <input type="text" id="name-input" name="playerName" maxlength="12" required>
+
+                    <p class="intro-error"></p>
+
+                    <button type="submit" class="how-to-play-btn">HOW TO PLAY</button>
+                </form>
+            </div>
+
+            <div id="instructions">
+                <div class="overlay-nav">
+                    <button class="mums-voice">SWITCH MUM<br><span>ON</span></button>
+                    <div class="sound-controls">
+                        <button class="back-btn">BACK</button>
+                        <audio class="key-press" src="audio/key-press.mp3"></audio>
+
+                        <audio class="in-between-tune" src="audio/in-between-tune.mp3" loop></audio>
+                        <button class="music-switch">SWITCH MUSIC <br> <span>OFF</span></button>
+                    </div>
+                </div>
+                <h2>HOW TO PLAY</h2>
+
+                <img class="angry-mother" src="images/angry-mum.svg" alt="cross mother">
+                <img class="angry-mother-talking" src="images/angry-mum-talking.svg" alt="cross mother talking">
+                <p class="bubble" id="bubble1">WHAT is going on in here?! I can't even see the floor!</p>
+                <p class="bubble" id="bubble2">Right, here's the deal - you tidy toys in the toy box and clothes in the
+                    wardrobe.
+                    I will give you 10p for each item put away.
+                </p>
+                <p class="bubble bubble3-at-level1" id="bubble3">Be quick, though. The time is ticking!</p>
+                <img class="ten-pence" src="images/coin-10p.png" alt="a 10p coin">
+
+
+                <img class="toy-box-overlay" src="./images/toy-box.png" alt="toy box">
+                <img class="wardrobe-overlay" src="./images/wardrobe.png" alt="wardrobe">
+                <img class="fat-arrow-down" src="./images/fat-arrow.svg" alt="fat arrow down">
+                <img class="fat-arrow-up" src="./images/fat-arrow.svg" alt="fat arrow up">
+                <img class="ball-overlay" src="./images/level1/toy-ball.png" alt="toy ball">
+                <img class="teddy-overlay" src="./images/level1/toy-teddy.png" alt="toy teddy">
+                <img class="multi-sock-overlay" src="./images/level1/multi-sock.png" alt="multi coloured sock">
+                <img class="red-hoody-overlay" src="./images/level1/red-hoody.png" alt="red hoody">
+                <img class="orange-t-shirt-overlay" src="images/level1/orange-tshirt.png" alt="orange t-shirt">
+                <img class="red-trainers-overlay" src="images/level1/red-trainers.png" alt="red trainers">
+                <img class="toy-rabbit-overlay" src="images/level1/toy-rabbit.png" alt="toy rabbit">
+
+                <button class="startbtn">START!</button>
+            </div>
+            <div id="count-down-screen">
+                <audio class="beeps" src="audio/count-down-beeps.mp3" alt="count down beeps" preload="auto"></audio>
+                <div id="count-down-timer"></div>
+                <div class="go"></div>
+                <div class="pink-circle"></div>
+                <div class="blue-circle"></div>
+                <div class="orange-circle"></div>
+                <div class="yellow-circle"></div>
+                <div class="small-pink-circle"></div>
+                <div class="small-blue-circle"></div>
+                <div class="small-orange-circle"></div>
+                <div class="small-yellow-circle"></div>
+                <img class="star star-orange" src="images/star-orange.png" alt="star image">
+                <img class="star star-blue" src="images/star-blue.png" alt="star image">
+                <img class="star star-pink" src="images/star-pink.png" alt="star image">
+                <img class="star star-yellow" src="images/star-yellow.png" alt="star image">
+                <img class="star star-orange-clone" src="images/star-orange.png" alt="star image">
+                <img class="star star-blue-clone" src="images/star-blue.png" alt="star image">
+                <img class="star star-pink-clone" src="images/star-pink.png" alt="star image">
+                <img class="star star-yellow-clone" src="images/star-yellow.png" alt="star image">
+            </div>
+
+            <div class="top-nav">
+                <div id="score" data-value="10">SCORE: <span>0</span></div>
+                <div id="timer">TIMER: <span>0</span></div>
+                <div id="game-level">LEVEL 1</div>
+                <div class="wrapper-for-name-avatar">
+                    <div class="avatar"></div>
+                    <div class="player-name">Player's name</div>
+                </div>
+                <audio class="pop-sound" src="/audio/pop-sound.mp3" preload="auto"></audio>
+                <audio class="boing-sound" src="/audio/spring-boing.mp3" preload="auto"></audio>
+                <audio class="level-passed" src="/audio/level-passed.mp3" preload="auto"></audio>
+                <audio class="bg-music" src="/audio/background-tune.mp3" loop></audio>
+                <button class="music-switch-level">SWITCH MUSIC <br> <span>OFF</span></button>
+            </div>
+            <p class="level-message"></p>
+            <button class="next-level-btn">NEXT LEVEL ></button>
+
+            <img class="coin" data-levels="1" src="images/coin-10p.png" alt="10p coin">
+            <img class="coin" data-levels="2" src="images/coin-20p.png" alt="20p coin">
+
+
+            <img src="images/wardrobe.png" id="wardrobe" class="dropzone" data-accepts="clothes" alt="wardrobe">
+
+
+            <img src="images/toy-box.png" id="toybox" class="dropzone" data-accepts="toy" alt="toy box">
+
+
+            <div class="items-grid">
+
+                <img src="images/level1/colorful-sock.png" id="colorful-sock" class="draggable" data-type="clothes"
+                    alt="colourful sock">
+
+
+                <img src="images/level1/toy-horse.png" id="toy-horse" class="small-toy draggable" data-type="toy"
+                    alt="toy horse">
+
+
+                <img src="images/level1/jeans.png" id="jeans" class="draggable" data-type="clothes" alt="jeans">
+
+
+                <img src="images/level1/toy-plane.png" id="toy-plane" class="small-toy draggable" data-type="toy"
+                    alt="toy plane">
+
+
+
+                <img src="images/level1/orange-tshirt.png" id="orange-tshirt" class="draggable" data-type="clothes"
+                    alt="orange t-shirt">
+
+
+                <img src="images/level1/toy-teddy.png" id="toy-teddy" class="small-toy draggable" data-type="toy"
+                    alt="toy teddy">
+
+
+
+                <img src="images/level1/red-trainers.png" id="red-trainers" class="draggable" data-type="clothes"
+                    alt="red trainers">
+
+
+                <img src="images/level1/toy-ball.png" id="toy-ball" class="draggable" data-type="toy" alt="toy ball">
+
+
+                <img src="images/level1/gloves.png" id="gloves" class="draggable" data-type="clothes" alt="gloves">
+
+
+                <img src="images/level1/toy-helicopter.png" id="toy-helicopter" class="small-toy draggable"
+                    data-type="toy" alt="toy helicopter">
+
+
+                <img src="images/level1/multi-sock.png" id="multi-sock" class="draggable" data-type="clothes"
+                    alt="multicoloured sock">
+
+
+                <img src="images/level1/toy-rabbit.png" id="toy-rabbit" class="small-toy draggable" data-type="toy"
+                    alt="toy rabbit">
+
+
+                <img src="images/level1/red-hoody.png" id="red-hoody" class="draggable" data-type="clothes"
+                    alt="red hoody">
+
+
+                <img src="images/level1/toy-train.png" id="toy-train" class="small-toy draggable" data-type="toy"
+                    alt="toy train">
+
+            </div>
+        </div>
+
+        <script src="jquery/jquery-3.2.1.js"></script>
+        <script src="jquery/jquery-ui.min.js"></script>
+        <script src="jquery/jquery.ui.touch-punch.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+
+</html>

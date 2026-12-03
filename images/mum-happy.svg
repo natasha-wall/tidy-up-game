@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" width="400" height="580">
+  <defs>
+    <clipPath id="headClip"><path d="M160 100 Q160 52 200 52 Q240 52 240 100 Q240 140 200 158 Q160 140 160 100 Z"/></clipPath>
+    <clipPath id="topClip"><path d="M150 184 Q200 170 250 184 L242 262 Q236 292 246 330 L154 330 Q164 292 158 262 Z"/></clipPath>
+    <clipPath id="legClip"><path d="M154 330 L246 330 L242 540 L208 540 L200 384 L192 540 L158 540 Z"/></clipPath>
+  </defs>
+  <!-- Flat style: no outlines, simple shapes, light/dark tones for depth -->
+
+  
+  <!-- Hair back and bun -->
+  <path d="M154 112 Q148 44 200 42 Q252 44 246 112 L242 142 Q200 132 158 142 Z" fill="#8f5230"/>
+  <path d="M226 50 Q250 62 246 112 L242 140 Q236 138 230 137 Z" fill="#7a4428"/>
+  <circle cx="200" cy="32" r="22" fill="#8f5230"/>
+  <path d="M200 10 Q222 12 222 32 Q220 20 200 10 Z" fill="#7a4428"/>
+  <ellipse cx="191" cy="22" rx="7" ry="4" fill="#b77a4c" transform="rotate(-25 191 22)"/>
+  <rect x="186" y="48" width="28" height="7" rx="3.5" fill="#ffc93c"/>
+
+  <!-- Arms (hands on hips) -->
+  <path d="M158 190 Q118 226 122 266 Q128 306 162 320" fill="none" stroke="#4cc3ac" stroke-width="22" stroke-linecap="round"/>
+  <path d="M150 204 Q126 228 128 262" fill="none" stroke="#6fd3bf" stroke-width="5" stroke-linecap="round"/>
+  <path d="M242 190 Q282 226 278 266 Q272 306 238 320" fill="none" stroke="#3fae98" stroke-width="22" stroke-linecap="round"/>
+  <path d="M252 204 Q274 228 272 258" fill="none" stroke="#55c2ac" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Neck -->
+  <rect x="190" y="146" width="20" height="36" fill="#e9ad8a"/>
+  <rect x="190" y="146" width="20" height="14" fill="#d9987a"/>
+
+  <!-- Top (shoulders, waist) -->
+  <path d="M150 184 Q200 170 250 184 L242 262 Q236 292 246 330 L154 330 Q164 292 158 262 Z" fill="#4cc3ac"/>
+  <g clip-path="url(#topClip)">
+    <rect x="200" y="160" width="60" height="180" fill="#3fae98"/>
+    <path d="M162 190 L170 186 L168 322 L162 322 Z" fill="#6fd3bf"/>
+  </g>
+  <path d="M190 172 L210 172 L210 178 L213 181 L200 206 L187 181 L190 178 Z" fill="#e9ad8a"/>
+
+  <!-- Trousers -->
+  <path d="M154 330 L246 330 L242 540 L208 540 L200 384 L192 540 L158 540 Z" fill="#2f5c9a"/>
+  <g clip-path="url(#legClip)">
+    <rect x="200" y="330" width="50" height="220" fill="#284f86"/>
+    <rect x="164" y="338" width="6" height="190" fill="#4472b0"/>
+  </g>
+  <rect x="152" y="324" width="96" height="8" rx="3" fill="#6b4a33"/>
+  <rect x="194" y="324" width="12" height="8" rx="2" fill="#ffc93c"/>
+
+  <!-- Shoes -->
+  <ellipse cx="174" cy="545" rx="22" ry="8" fill="#f4866a"/>
+  <ellipse cx="226" cy="545" rx="22" ry="8" fill="#f4866a"/>
+  <ellipse cx="168" cy="541" rx="8" ry="2.5" fill="#f9a990"/>
+  <ellipse cx="220" cy="541" rx="8" ry="2.5" fill="#f9a990"/>
+
+  <!-- Hands -->
+  <circle cx="162" cy="320" r="10" fill="#f8cfae"/>
+  <circle cx="238" cy="320" r="10" fill="#f8cfae"/>
+  <circle cx="159" cy="316" r="3" fill="#fde6d3"/>
+  <circle cx="235" cy="316" r="3" fill="#fde6d3"/>
+
+  <!-- Ears and earrings -->
+  <circle cx="161" cy="108" r="8" fill="#f8cfae"/>
+  <circle cx="239" cy="108" r="8" fill="#eebc99"/>
+  <circle cx="161" cy="120" r="3.5" fill="#ffc93c"/>
+  <circle cx="239" cy="120" r="3.5" fill="#e0a92a"/>
+
+  <!-- Head: oval with a defined chin -->
+  <path d="M160 100 Q160 52 200 52 Q240 52 240 100 Q240 140 200 158 Q160 140 160 100 Z" fill="#f8cfae"/>
+  <path d="M226 60 Q252 110 214 160 L250 160 L250 50 Z" fill="#eebc99" clip-path="url(#headClip)"/>
+  <ellipse cx="184" cy="78" rx="10" ry="4" fill="#fde6d3" transform="rotate(-15 184 78)"/>
+
+  <!-- Side-swept fringe -->
+  <path d="M157 104 Q156 52 200 50 Q246 52 243 104 Q236 76 214 68 Q186 74 157 104 Z" fill="#8f5230"/>
+  <path d="M226 60 Q244 74 243 104 Q238 84 226 72 Z" fill="#7a4428"/>
+  <path d="M170 78 Q186 64 206 62" fill="none" stroke="#b77a4c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Blush -->
+  <ellipse cx="177" cy="122" rx="8" ry="5" fill="#f4a3a0" opacity="0.65"/>
+  <ellipse cx="223" cy="122" rx="8" ry="5" fill="#f4a3a0" opacity="0.65"/>
+
+  <!-- Eyes: smaller, almond, with lashes -->
+  <ellipse cx="184" cy="106" rx="6" ry="4.5" fill="#3b2418"/>
+  <ellipse cx="216" cy="106" rx="6" ry="4.5" fill="#3b2418"/>
+  <circle cx="186" cy="104.5" r="1.6" fill="#fff"/>
+  <circle cx="218" cy="104.5" r="1.6" fill="#fff"/>
+  <path d="M178 104 L174 101" stroke="#3b2418" stroke-width="2" stroke-linecap="round"/>
+  <path d="M222 104 L226 101" stroke="#3b2418" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Cross brows -->
+  <path d="M174 95 Q183 88 192 93" fill="none" stroke="#6e3c22" stroke-width="4" stroke-linecap="round"/>
+  <path d="M226 95 Q217 88 208 93" fill="none" stroke="#6e3c22" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Nose: longer -->
+  <path d="M200 108 Q198 120 196 124 Q200 127 204 124" fill="none" stroke="#e29a7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mouth (closed, cross, with lip colour) -->
+  <g class="mouth">
+    <path d="M187 134 Q200 144 213 134" fill="none" stroke="#a5504a" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>
