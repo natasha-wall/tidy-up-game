@@ -672,6 +672,10 @@ body {
     rotate: -3deg;
 }
 
+#pocket-money-time h2 {
+    font-size: 5.5cqw;
+}
+
 h4 {
    text-align: center;
    color: #1cbe96;
@@ -984,7 +988,7 @@ h2, h1 {
     justify-content: space-between;
     align-items: center;
     position: absolute;
-    top: 2%;
+    top: 1.2%;
     left: 1.5%;
     right: 1.5%;      
     margin: 10px auto;
@@ -1095,7 +1099,7 @@ h2, h1 {
 @keyframes moving {
     0% {transform: translateX(0);  }
     
-    50% { transform: translateX(-10px); }
+    50% { transform: translateX(-0.74cqw); }
    
     100% { transform: translateX(0); }
 }
@@ -1130,7 +1134,7 @@ h2, h1 {
     top: 17%;
     left: 23%;               /* lets the tail be positioned against the bubble */
     background-color: #fff;
-    border: 3px solid #8a5a3c;        /* same brown as your outlines */
+    border: 0.2cqw solid #8a5a3c;        /* same brown as your outlines */
     border-radius: 20px;
     padding: 1cqw 1.5cqw;
     max-width: 22cqw;
@@ -1175,15 +1179,15 @@ h2, h1 {
 }
 
 .bubble::before {                    /* brown outline */
-    left: -23px;
-    border-width: 12px 20px 12px 0;
+    left: -1.7cqw;
+    border-width: 0.9cqw 1.5cqw 0.9cqw 0;
     border-color: transparent #8a5a3c transparent transparent;
 }
 
 .bubble::after {                     /* white fill */
-    left: -17px;
-    margin-top: 3px;
-    border-width: 9px 17px 9px 0;
+    left: -1.3cqw;
+    margin-top: 0.2cqw;
+    border-width: 0.7cqw 1.3cqw 0.7cqw 0;
     border-color: transparent #fff transparent transparent;
 }
 
