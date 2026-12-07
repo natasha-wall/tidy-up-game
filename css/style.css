@@ -75,7 +75,7 @@ body {
     right: 1.5%;
     display: flex;
     justify-content: space-between;
-    align-items: center;    
+    align-items: flex-start;    
     margin: 10px auto;
     z-index: 10;
 }
