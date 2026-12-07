@@ -1134,7 +1134,7 @@ h2, h1 {
     top: 17%;
     left: 23%;               /* lets the tail be positioned against the bubble */
     background-color: #fff;
-    border: 0.2cqw solid #8a5a3c;        /* same brown as your outlines */
+    border: 0.3cqw solid #8a5a3c;        /* same brown as your outlines */
     border-radius: 20px;
     padding: 1cqw 1.5cqw;
     max-width: 22cqw;
