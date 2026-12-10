@@ -302,7 +302,8 @@ $(".avatar-option").on("click", function () { //when clicked on, avatars get .se
     //removed from all avatars and then added to the one that's been clicked
     $(".avatar-option").removeClass("selected");
     $(this).addClass("selected");
-    chosenAvatar = $(this).attr("src"); //chosenAvatar is saved with the image path that's been chosen    
+    chosenAvatar = $(this).attr("src"); //chosenAvatar is saved with the image path that's been chosen  
+    $('input[name=playerName]').focus();
 })
 
 function loadVoices() { //function that loads female voices in various browsers
