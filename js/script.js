@@ -619,7 +619,7 @@ function startLevel() { //the start of the game, game board div revealed
     startTimer(); //starting the timer function defined below
 
     function startTimer() {
-        counter = 16; //starting value of the count down timer
+        counter = 25; //starting value of the count down timer
         clearTimer = setInterval(function () { //setting interval function that runs every second
             counter--;
             if (counter >= 0) { //while the timer is more or equals 0
